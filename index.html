@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbfaf3">
+  <meta name="description" content="Portrait, editorial and wedding photography by David Ogheneovo, a Lagos-based photographer. Explore selected work and enquire about a commission.">
+  <meta property="og:title" content="David Ogheneovo — Photographer">
+  <meta property="og:description" content="Portraits with presence and story. Portrait, editorial and wedding photography in Lagos, Nigeria.">
+  <meta property="og:type" content="website">
+  <link rel="preload" as="image" href="img/k4.jpg">
+  <title>David Ogheneovo — Portrait &amp; Wedding Photographer, Lagos</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fbfaf3;
+      --paper-2: #f3f4e8;
+      --ink: #18332b;
+      --muted: #64736a;
+      --forest: #174936;
+      --forest-deep: #113b2c;
+      --leaf: #d8ef69;
+      --leaf-dark: #b7d83d;
+      --mint: #dcefe0;
+      --line: #e3e6d8;
+      --white: #fffefa;
+      --orange: #f4a967;
+      --shadow: 0 24px 62px rgba(30, 60, 43, .13);
+      --max: 1200px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 86px; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: "Avenir Next", Avenir, "Trebuchet MS", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img { display: block; width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    .wrap { width: min(var(--max), calc(100% - 56px)); margin-inline: auto; }
+    .skip-link { position: absolute; left: 16px; top: -60px; z-index: 99; padding: 12px 16px; border-radius: 12px; color: white; background: var(--forest); }
+    .skip-link:focus { top: 12px; }
+
+    /* Navigation */
+    .site-header { position: sticky; top: 0; z-index: 20; border-bottom: 1px solid rgba(24, 51, 43, .09); background: rgba(251, 250, 243, .92); backdrop-filter: blur(14px); }
+    .nav-row { position: relative; min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 11px; flex: 0 0 auto; }
+    .brand-mark { width: 39px; height: 39px; display: grid; place-items: center; border-radius: 14px; color: var(--forest); background: var(--leaf); transform: rotate(-5deg); }
+    .brand-mark svg { width: 24px; height: 24px; }
+    .brand-name { font-size: 17px; font-weight: 850; letter-spacing: -.055em; line-height: 1.08; }
+    .brand-name small { display: block; margin-top: 3px; color: #758279; font-size: 9px; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+    .nav-links { display: flex; align-items: center; gap: clamp(20px, 3vw, 36px); margin-left: auto; }
+    .nav-links a { color: #53645a; font-size: 12px; font-weight: 750; transition: color .2s ease; }
+    .nav-links a:hover, .nav-links a:focus-visible { color: #78a21d; }
+    .button { min-height: 52px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 0 22px; border: 0; border-radius: 999px; color: #fff; background: var(--forest); font-size: 13px; font-weight: 850; letter-spacing: -.01em; cursor: pointer; box-shadow: 0 8px 18px rgba(23, 73, 54, .14); transition: transform .2s ease, background .2s ease, box-shadow .2s ease; }
+    .button:hover { transform: translateY(-2px); background: #226044; box-shadow: 0 12px 25px rgba(23, 73, 54, .2); }
+    .button svg { width: 16px; height: 16px; }
+    .button-small { min-height: 44px; padding: 0 17px; font-size: 11px; }
+    .button-light { color: var(--forest-deep); background: var(--leaf); box-shadow: none; }
+    .button-light:hover { color: var(--forest-deep); background: #c7e24c; }
+    .menu-toggle { display: none; width: 42px; height: 42px; place-items: center; margin-left: auto; border: 1px solid var(--line); border-radius: 50%; color: var(--ink); background: var(--white); cursor: pointer; }
+    .menu-toggle svg { width: 19px; height: 19px; }
+
+    /* Hero */
+    .hero { display: grid; grid-template-columns: .98fr 1.02fr; gap: clamp(28px, 5vw, 70px); align-items: center; padding-top: 45px; padding-bottom: 77px; }
+    .hero-copy { padding: 15px 0 20px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 21px; color: #54725b; font-size: 10px; font-weight: 900; letter-spacing: .14em; text-transform: uppercase; }
+    .eyebrow-dot { width: 9px; height: 9px; border-radius: 50%; background: #9fc53c; box-shadow: 0 0 0 5px rgba(159, 197, 60, .16); }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { max-width: 640px; margin-bottom: 23px; font-size: clamp(53px, 6.4vw, 83px); line-height: .99; font-weight: 850; letter-spacing: -.075em; }
+    .h1-accent { position: relative; z-index: 0; display: inline-block; }
+    .h1-accent::after { content: ""; position: absolute; z-index: -1; height: 15px; left: 1px; right: -4px; bottom: 3px; border-radius: 99px 32px 99px 40px; background: var(--leaf); transform: rotate(-1.8deg); }
+    .hero-lead { max-width: 475px; margin-bottom: 27px; color: #5a6960; font-size: 16px; line-height: 1.8; }
+    .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
+    .text-link { display: inline-flex; align-items: center; gap: 8px; color: var(--forest); font-size: 12px; font-weight: 850; }
+    .text-link span { font-size: 18px; transition: transform .2s ease; }
+    .text-link:hover span { transform: translateX(4px); }
+    .micro-note { margin: 17px 0 0; color: #839087; font-size: 10px; letter-spacing: .02em; }
+    .hero-visual { position: relative; isolation: isolate; display: grid; place-items: center; min-height: 500px; }
+    .hero-visual::before { content: ""; position: absolute; z-index: -2; width: min(440px, 88%); aspect-ratio: 1; border-radius: 50%; background: #f3edc9; }
+    .hero-visual::after { content: ""; position: absolute; z-index: -1; width: 88%; height: 76%; left: 5%; top: 13%; border-radius: 48% 52% 55% 45%; background: #eff1d7; transform: rotate(-8deg); }
+    .hero-photo { position: relative; width: min(82%, 430px); aspect-ratio: 4 / 5; overflow: hidden; border: 8px solid rgba(255, 254, 250, .78); border-radius: 28px 120px 28px 28px; box-shadow: var(--shadow); transform: rotate(1.5deg); }
+    .hero-photo img { height: 100%; object-fit: cover; object-position: center 28%; }
+    .photo-chip { position: absolute; z-index: 2; display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border: 1px solid rgba(24, 51, 43, .07); border-radius: 999px; color: var(--forest); background: rgba(255, 254, 250, .95); box-shadow: 0 12px 27px rgba(53, 67, 41, .1); font-size: 10px; font-weight: 850; }
+    .photo-chip svg { width: 16px; height: 16px; }
+    .chip-top { top: 68px; right: 0; transform: rotate(4deg); }
+    .chip-bottom { bottom: 49px; left: 0; transform: rotate(-4deg); }
+    .spark { position: absolute; color: #e4a149; font-size: 25px; }
+    .spark-a { top: 42px; left: 12%; transform: rotate(12deg); }
+    .spark-b { right: 7%; bottom: 100px; color: #84a93a; font-size: 19px; }
+
+    /* Sprig-style strip and section rhythm */
+    .ticker { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #f6f5eb; }
+    .ticker-inner { min-height: 64px; display: flex; align-items: center; justify-content: center; gap: clamp(14px, 4vw, 48px); color: #5e715e; font-size: 9px; font-weight: 900; letter-spacing: .13em; text-transform: uppercase; }
+    .ticker-inner span { display: inline-flex; align-items: center; gap: 12px; white-space: nowrap; }
+    .ticker-inner b { color: #a6c54a; font-size: 16px; }
+    .section { padding: 99px 0; }
+    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 28px; margin-bottom: 36px; }
+    .section-kicker { margin-bottom: 12px; color: #6b8d34; font-size: 9px; font-weight: 900; letter-spacing: .17em; text-transform: uppercase; }
+    h2 { margin-bottom: 0; font-size: clamp(37px, 4.5vw, 57px); line-height: 1.02; font-weight: 850; letter-spacing: -.065em; }
+    .section-head p { max-width: 395px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.75; }
+    .section-head h2 em { color: #719a23; font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+
+    /* Selected work */
+    .work-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 17px; }
+    .work-card { margin: 0; }
+    .work-frame { position: relative; overflow: hidden; aspect-ratio: 4 / 5; border-radius: 21px; background: #e8e8dc; }
+    .work-frame img { height: 100%; object-fit: cover; transition: transform .55s cubic-bezier(.2,.7,.2,1); }
+    .work-card:hover .work-frame img { transform: scale(1.045); }
+    .work-card:nth-child(2) .work-frame img { object-position: center 28%; }
+    .work-card:nth-child(3) .work-frame img { object-position: center 28%; }
+    .work-card:nth-child(4) .work-frame img { object-position: center 26%; }
+    .work-card:nth-child(5) .work-frame img { object-position: center 28%; }
+    .work-card:nth-child(6) .work-frame img { object-position: center 36%; }
+    .work-caption { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 11px 2px 0; color: var(--ink); font-size: 11px; font-weight: 850; }
+    .work-caption span:last-child { color: #819087; font-size: 9px; font-weight: 700; }
+
+    /* Photo series */
+    .series-section { padding: 94px 0 101px; color: var(--white); background: var(--forest-deep); }
+    .series-section .section-head { margin-bottom: 45px; }
+    .series-section .section-kicker { color: var(--leaf); }
+    .series-section h2 { color: var(--white); }
+    .series-section .section-head p { color: #c7d7c8; }
+    .series-block { padding: 35px 0; border-top: 1px solid rgba(255,255,255,.15); }
+    .series-block:last-child { padding-bottom: 0; }
+    .series-title-row { display: flex; align-items: end; justify-content: space-between; gap: 22px; margin-bottom: 19px; }
+    .series-title-row h3 { margin: 0; font-size: clamp(26px, 3vw, 37px); line-height: 1.05; font-weight: 750; letter-spacing: -.055em; }
+    .series-title-row p { max-width: 470px; margin: 0; color: #c7d7c8; font-size: 12px; line-height: 1.7; }
+    .series-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 13px; }
+    .series-grid.two-up { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 850px; }
+    .series-frame { overflow: hidden; aspect-ratio: 4 / 5; border-radius: 17px; background: rgba(255,255,255,.1); }
+    .series-frame img { height: 100%; object-fit: cover; transition: transform .55s ease; }
+    .series-frame:hover img { transform: scale(1.04); }
+    .series-grid.two-up .series-frame:first-child img { object-position: center 27%; }
+    .series-grid.two-up .series-frame:last-child img { object-position: center 28%; }
+
+    /* Weddings */
+    .wedding-layout { display: grid; grid-template-columns: .9fr 1.1fr; gap: 17px; align-items: stretch; }
+    .wedding-feature, .wedding-small { position: relative; overflow: hidden; border-radius: 23px; background: #e9e6dc; }
+    .wedding-feature { min-height: 570px; }
+    .wedding-feature img, .wedding-small img { width: 100%; height: 100%; object-fit: cover; transition: transform .55s ease; }
+    .wedding-feature:hover img, .wedding-small:hover img { transform: scale(1.035); }
+    .wedding-feature img { object-position: center 33%; }
+    .wedding-side { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
+    .wedding-small { min-height: 0; aspect-ratio: 1 / 1.08; }
+    .wedding-small:nth-child(1) img { object-position: center 33%; }
+    .wedding-small:nth-child(2) img { object-position: center; }
+    .wedding-small:nth-child(3) img { object-position: center; }
+    .wedding-small:nth-child(4) img { object-position: center 24%; }
+    .wedding-tag { position: absolute; left: 15px; bottom: 15px; padding: 9px 12px; border-radius: 999px; color: var(--forest); background: rgba(255,254,250,.94); font-size: 9px; font-weight: 850; letter-spacing: .06em; text-transform: uppercase; }
+
+    /* Commission cards */
+    .service-section { padding: 89px 0 98px; background: #f1f3e7; }
+    .service-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; }
+    .service-card { min-height: 250px; padding: 25px; border: 1px solid #e6e9da; border-radius: 21px; background: var(--white); transition: transform .25s ease, box-shadow .25s ease; }
+    .service-card:hover { transform: translateY(-4px); box-shadow: 0 17px 36px rgba(41,65,43,.08); }
+    .service-icon { width: 46px; height: 46px; display: grid; place-items: center; margin-bottom: 22px; border-radius: 15px; color: var(--forest); background: #eef4d6; }
+    .service-card:nth-child(2) .service-icon { color: #965d2d; background: #fbe8d1; }
+    .service-card:nth-child(3) .service-icon { color: #47765c; background: #e1f0e4; }
+    .service-icon svg { width: 24px; height: 24px; }
+    .service-card h3 { margin-bottom: 8px; font-size: 19px; line-height: 1.15; font-weight: 850; letter-spacing: -.04em; }
+    .service-card p { max-width: 310px; margin-bottom: 0; color: #718076; font-size: 12px; line-height: 1.75; }
+    .service-card ul { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 16px 0 0; list-style: none; }
+    .service-card li { padding: 5px 9px; border-radius: 999px; color: #597062; background: #f2f4e9; font-size: 9px; font-weight: 750; }
+
+    /* About */
+    .about-section { padding: 99px 0; }
+    .about-layout { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: clamp(34px, 7vw, 88px); }
+    .about-photo-wrap { position: relative; isolation: isolate; padding: 18px 20px 18px 0; }
+    .about-photo-wrap::before { content: ""; position: absolute; z-index: -1; left: -20px; bottom: -6px; width: 83%; height: 83%; border-radius: 45% 55% 45% 55%; background: var(--leaf); transform: rotate(-8deg); }
+    .about-photo { overflow: hidden; aspect-ratio: 4 / 5; border: 7px solid var(--white); border-radius: 25px 25px 100px 25px; box-shadow: var(--shadow); }
+    .about-photo img { height: 100%; object-fit: cover; object-position: center 37%; filter: grayscale(1); }
+    .about-copy h2 { margin-bottom: 19px; }
+    .about-copy .section-kicker { margin-bottom: 11px; }
+    .about-copy p { max-width: 600px; margin-bottom: 14px; color: #64736a; font-size: 13px; line-height: 1.8; }
+    .about-quote { max-width: 570px; padding: 14px 0 14px 20px; margin: 20px 0 0; border-left: 3px solid var(--leaf-dark); color: var(--forest); font-family: Georgia, "Times New Roman", serif; font-size: clamp(21px, 2.4vw, 29px); font-style: italic; line-height: 1.3; }
+
+    /* Contact */
+    .contact-section { padding: 0 0 83px; }
+    .contact-panel { position: relative; display: grid; grid-template-columns: 1fr .92fr; gap: 44px; align-items: center; overflow: hidden; padding: 61px 62px; border-radius: 32px; color: var(--white); background: var(--forest-deep); }
+    .contact-panel::before, .contact-panel::after { content: ""; position: absolute; border: 1px solid rgba(216,239,105,.16); border-radius: 50%; pointer-events: none; }
+    .contact-panel::before { width: 360px; height: 360px; top: -230px; right: -25px; }
+    .contact-panel::after { width: 500px; height: 500px; top: -300px; right: -90px; }
+    .contact-copy, .contact-card { position: relative; z-index: 1; }
+    .contact-copy .section-kicker { color: var(--leaf); }
+    .contact-copy h2 { max-width: 520px; margin-bottom: 15px; color: var(--white); font-size: clamp(39px, 4.7vw, 59px); }
+    .contact-copy p { max-width: 405px; margin-bottom: 20px; color: #c7d7c8; font-size: 13px; line-height: 1.75; }
+    .contact-location { display: inline-flex; align-items: center; gap: 8px; color: #d7e1d2; font-size: 10px; font-weight: 800; }
+    .contact-location svg { width: 15px; height: 15px; color: var(--leaf); }
+    .contact-card { padding: 24px; border-radius: 21px; color: var(--ink); background: var(--white); box-shadow: 0 17px 50px rgba(0,0,0,.12); }
+    .contact-card h3 { margin-bottom: 5px; font-size: 19px; font-weight: 850; letter-spacing: -.04em; }
+    .contact-card > p { margin-bottom: 17px; color: #758078; font-size: 11px; }
+    .contact-links { display: grid; gap: 9px; }
+    .contact-link { min-height: 48px; display: flex; align-items: center; gap: 12px; padding: 0 13px; border: 1px solid #e8ebdf; border-radius: 13px; background: #fafbf5; transition: border-color .2s, transform .2s; }
+    .contact-link:hover { transform: translateY(-1px); border-color: #a5c94b; }
+    .contact-link svg { width: 18px; height: 18px; flex: 0 0 auto; color: #5c8333; }
+    .contact-link span { display: flex; flex-direction: column; color: var(--ink); font-size: 11px; font-weight: 850; line-height: 1.3; }
+    .contact-link small { color: #849087; font-size: 9px; font-weight: 600; }
+
+    .site-footer { border-top: 1px solid var(--line); }
+    .footer-row { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 20px; color: #7a887e; font-size: 10px; }
+    .footer-brand { display: inline-flex; align-items: center; gap: 9px; color: var(--ink); font-size: 11px; font-weight: 900; }
+    .footer-brand .brand-mark { width: 28px; height: 28px; border-radius: 10px; }
+    .footer-brand .brand-mark svg { width: 17px; height: 17px; }
+    .footer-note { margin: 0; text-align: right; }
+
+    @media (max-width: 960px) {
+      .wrap { width: min(var(--max), calc(100% - 40px)); }
+      .hero { gap: 26px; }
+      h1 { font-size: clamp(50px, 7vw, 70px); }
+      .hero-visual { min-height: 430px; }
+      .hero-photo { width: 86%; }
+      .section { padding: 80px 0; }
+      .contact-panel { padding: 48px 38px; gap: 27px; }
+      .wedding-feature { min-height: 500px; }
+    }
+    @media (max-width: 700px) {
+      .wrap { width: min(var(--max), calc(100% - 34px)); }
+      .nav-row { min-height: 72px; }
+      .brand-mark { width: 35px; height: 35px; }
+      .brand-name { font-size: 15px; }
+      .menu-toggle { display: grid; margin-right: 10px; }
+      .nav-links { position: absolute; top: calc(100% + 1px); left: 0; right: 0; display: none; flex-direction: column; align-items: stretch; gap: 0; margin: 0; padding: 8px 12px; border: 1px solid var(--line); border-radius: 0 0 17px 17px; background: var(--white); box-shadow: 0 18px 45px rgba(30,50,35,.12); }
+      .nav-links.is-open { display: flex; }
+      .nav-links a { padding: 12px 10px; border-radius: 9px; }
+      .nav-links a:hover { background: #f3f6e6; }
+      .nav-cta { min-height: 40px; padding: 0 13px; font-size: 10px; }
+      .hero { grid-template-columns: 1fr; gap: 3px; padding-top: 36px; padding-bottom: 44px; }
+      .hero-copy { padding: 0; }
+      .eyebrow { margin-bottom: 17px; font-size: 9px; }
+      h1 { max-width: 540px; margin-bottom: 18px; font-size: clamp(49px, 13.5vw, 70px); }
+      .hero-lead { max-width: 520px; margin-bottom: 21px; font-size: 14px; }
+      .hero-actions { gap: 16px; }
+      .button { min-height: 48px; padding: 0 18px; font-size: 12px; }
+      .micro-note { margin-top: 12px; font-size: 9px; }
+      .hero-visual { min-height: 365px; margin: 6px -8px 0; }
+      .hero-visual::before { width: min(330px, 83%); }
+      .hero-photo { width: min(79%, 340px); border-width: 6px; border-radius: 22px 90px 22px 22px; }
+      .photo-chip { padding: 8px 11px; font-size: 8px; }
+      .chip-top { top: 20px; right: 3px; }
+      .chip-bottom { bottom: 17px; left: 0; }
+      .spark-a { top: 14px; left: 11%; }
+      .spark-b { right: 7%; bottom: 53px; }
+      .ticker-inner { min-height: 55px; gap: 11px; overflow: hidden; font-size: 7px; letter-spacing: .08em; }
+      .ticker-inner span { gap: 6px; }
+      .ticker-inner span:nth-child(2), .ticker-inner span:nth-child(4) { display: none; }
+      .section { padding: 72px 0; }
+      .section-head { display: block; margin-bottom: 28px; }
+      .section-kicker { font-size: 8px; }
+      h2 { font-size: clamp(34px, 9vw, 46px); }
+      .section-head p { max-width: 480px; margin-top: 11px; font-size: 12px; }
+      .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+      .work-frame { border-radius: 15px; }
+      .work-caption { align-items: flex-start; flex-direction: column; gap: 0; padding-top: 8px; font-size: 10px; }
+      .work-caption span:last-child { font-size: 8px; }
+      .series-section { padding: 72px 0; }
+      .series-section .section-head { margin-bottom: 30px; }
+      .series-block { padding: 25px 0; }
+      .series-title-row { display: block; margin-bottom: 13px; }
+      .series-title-row h3 { margin-bottom: 7px; font-size: 27px; }
+      .series-title-row p { font-size: 11px; }
+      .series-grid { gap: 9px; }
+      .series-frame { border-radius: 13px; }
+      .series-grid.two-up { max-width: none; }
+      .wedding-layout { grid-template-columns: 1fr; gap: 11px; }
+      .wedding-feature { min-height: 0; aspect-ratio: 4 / 5; border-radius: 18px; }
+      .wedding-side { gap: 9px; }
+      .wedding-small { aspect-ratio: 1 / 1.1; border-radius: 14px; }
+      .wedding-tag { left: 10px; bottom: 10px; padding: 7px 9px; font-size: 8px; }
+      .service-section { padding: 72px 0; }
+      .service-grid { grid-template-columns: 1fr; gap: 10px; }
+      .service-card { min-height: 0; padding: 21px; border-radius: 17px; }
+      .service-icon { width: 41px; height: 41px; margin-bottom: 16px; border-radius: 13px; }
+      .service-card h3 { font-size: 17px; }
+      .service-card p { font-size: 11px; }
+      .service-card li { font-size: 8px; }
+      .about-section { padding: 73px 0; }
+      .about-layout { grid-template-columns: 1fr; gap: 29px; }
+      .about-photo-wrap { width: min(80%, 370px); padding: 12px 14px 12px 0; margin-inline: auto; }
+      .about-photo { border-width: 5px; border-radius: 20px 20px 80px 20px; }
+      .about-copy h2 { font-size: 42px; }
+      .about-copy p { font-size: 12px; }
+      .about-quote { font-size: 22px; }
+      .contact-section { padding-bottom: 65px; }
+      .contact-panel { grid-template-columns: 1fr; gap: 25px; padding: 34px 22px 22px; border-radius: 23px; }
+      .contact-copy h2 { font-size: 42px; }
+      .contact-copy p { font-size: 12px; }
+      .contact-card { padding: 19px 16px; border-radius: 17px; }
+      .footer-row { min-height: 92px; align-items: flex-start; flex-direction: column; justify-content: center; gap: 8px; padding: 13px 0; }
+      .footer-note { text-align: left; }
+    }
+    @media (max-width: 410px) {
+      .wrap { width: calc(100% - 28px); }
+      .brand-name small { font-size: 8px; }
+      .nav-cta { padding: 0 10px; }
+      .menu-toggle { margin-right: 5px; }
+      .work-grid { gap: 9px; }
+      .work-caption { font-size: 9px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="#top" aria-label="David Ogheneovo home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M5.5 11.5a3 3 0 0 1 3-3h15a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3h-15a3 3 0 0 1-3-3v-10Z" stroke="currentColor" stroke-width="1.8"/><circle cx="16" cy="16.5" r="4.3" stroke="currentColor" stroke-width="1.8"/><path d="M11 8.5 12.4 6h6.2L20 8.5M23 12h.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand-name">David Ogheneovo<small>Photography · Lagos</small></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#series">Series</a>
+        <a href="#weddings">Weddings</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="button button-small nav-cta" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> Portraits · Editorial · Weddings</div>
+        <h1 id="hero-title">Portraits with <span class="h1-accent">presence.</span><br>Stories that stay.</h1>
+        <p class="hero-lead">I’m David, a Lagos-based photographer drawn to people, individuality, and the moments that make a picture feel like more than a picture.</p>
+        <div class="hero-actions">
+          <a class="button" href="#contact">Enquire about a shoot
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="text-link" href="#work">Explore the work <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="micro-note">Based in Lagos, Nigeria · Available for commissions and collaborations</p>
+      </div>
+      <div class="hero-visual" role="img" aria-label="Portrait of a woman with sculpted braids, rose earrings, and gold jewellery">
+        <span class="spark spark-a" aria-hidden="true">✳</span>
+        <span class="spark spark-b" aria-hidden="true">✦</span>
+        <div class="photo-chip chip-top"><span aria-hidden="true">✦</span> Images with feeling</div>
+        <div class="photo-chip chip-bottom">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3.5 6.5h13v9h-13v-9Z" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="11" r="2.6" stroke="currentColor" stroke-width="1.5"/><path d="M6.5 6.5 7.7 4.7h4.6l1.2 1.8" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          A thoughtful eye, every frame
+        </div>
+        <div class="hero-photo"><img src="img/k4.jpg" alt="Close-up portrait of a woman with braided buns, a gold head chain and red rose earrings" fetchpriority="high"></div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Photography services in Lagos">
+      <div class="wrap ticker-inner">
+        <span>Portraits <b aria-hidden="true">✳</b></span>
+        <span>Editorial <b aria-hidden="true">✳</b></span>
+        <span>Wedding stories <b aria-hidden="true">✳</b></span>
+        <span>Lagos, Nigeria</span>
+      </div>
+    </div>
+
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">A little look around</div>
+            <h2 id="work-title">A few frames,<br><em>a thousand feelings.</em></h2>
+          </div>
+          <p>A selection of portraits from independent projects, creative collaborations, and studio work. Different people, different moods—always a story worth keeping.</p>
+        </div>
+        <div class="work-grid">
+          <figure class="work-card"><div class="work-frame"><img src="img/p1.jpg" alt="Smiling woman in a red one-shoulder dress seated against a warm studio backdrop" loading="lazy" decoding="async"></div><figcaption class="work-caption"><span>In red, seated</span><span>Studio portrait</span></figcaption></figure>
+          <figure class="work-card"><div class="work-frame"><img src="img/p27.jpg" alt="Woman in a white dress and sheer ruffled wrap standing against a lime-green wall" loading="lazy" decoding="async"></div><figcaption class="work-caption"><span>Soft structure</span><span>Portrait</span></figcaption></figure>
+          <figure class="work-card"><div class="work-frame"><img src="img/p26.jpg" alt="Woman in a white ruffled dress posing against a lime-green wall and dark door" loading="lazy" decoding="async"></div><figcaption class="work-caption"><span>In white</span><span>Portrait</span></figcaption></figure>
+          <figure class="work-card"><div class="work-frame"><img src="img/p7.jpg" alt="Laughing woman in a vivid red dress against a warm orange backdrop" loading="lazy" decoding="async"></div><figcaption class="work-caption"><span>In red, in motion</span><span>Studio portrait</span></figcaption></figure>
+          <figure class="work-card"><div class="work-frame"><img src="img/s5.jpg" alt="Black-and-white portrait of a young man in a dark jacket, arms folded" loading="lazy" decoding="async"></div><figcaption class="work-caption"><span>Still, in denim</span><span>Portrait</span></figcaption></figure>
+          <figure class="work-card"><div class="work-frame"><img src="img/s8.jpg" alt="Black-and-white portrait of a smiling young man in a dark denim jacket" loading="lazy" decoding="async"></div><figcaption class="work-caption"><span>Good company</span><span>Portrait</span></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="series-section" id="series" aria-labelledby="series-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-kicker">Personal work · visual studies</div><h2 id="series-title">Ideas, followed<br>all the way through.</h2></div>
+          <p>Some stories want more than one frame. These small series let a mood, a detail, and a point of view unfold together.</p>
+        </div>
+        <article class="series-block">
+          <div class="series-title-row"><h3>Rose &amp; Gold</h3><p>Editorial portraits in sculpted braids, gold details, and red roses—colour, character, and a little drama.</p></div>
+          <div class="series-grid two-up">
+            <div class="series-frame"><img src="img/k4.jpg" alt="Close-up portrait of a woman with braided buns, a gold head chain and red rose earrings" loading="lazy" decoding="async"></div>
+            <div class="series-frame"><img src="img/k10.jpg" alt="Profile portrait of a woman with a braided updo, red rose earrings and a gold arm cuff" loading="lazy" decoding="async"></div>
+          </div>
+        </article>
+        <article class="series-block">
+          <div class="series-title-row"><h3>Pearl &amp; Cowrie</h3><p>Bantu knots, layers of pearls, white texture, and expressive hands against a warm, intimate backdrop.</p></div>
+          <div class="series-grid two-up">
+            <div class="series-frame"><img src="img/m1.jpg" alt="Woman in a white feathered top and layered pearls, hands raised to her bantu knots" loading="lazy" decoding="async"></div>
+            <div class="series-frame"><img src="img/m2.jpg" alt="Woman framing her face with ringed fingers, pearls at her neck and wrists" loading="lazy" decoding="async"></div>
+          </div>
+        </article>
+        <article class="series-block">
+          <div class="series-title-row"><h3>Checkmate</h3><p>A black-and-white study in strategy and stillness: chess pieces, rings, and a steady gaze.</p></div>
+          <div class="series-grid">
+            <div class="series-frame"><img src="img/m6bw.jpg" alt="Black-and-white portrait of a woman holding a chess queen beside her face" loading="lazy" decoding="async"></div>
+            <div class="series-frame"><img src="img/m7bw.jpg" alt="Black-and-white close-up of a ringed hand moving a chess piece onto a black king" loading="lazy" decoding="async"></div>
+            <div class="series-frame"><img src="img/m11bw.jpg" alt="Black-and-white portrait of a woman in a black top with sculpted braids and statement earrings" loading="lazy" decoding="async"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="weddings" aria-labelledby="weddings-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-kicker">The day, as it felt</div><h2 id="weddings-title">Big moments.<br><em>Little details.</em></h2></div>
+          <p>The walk down the aisle, the happy nerves, the details chosen with care—and all the moments in between. Wedding coverage built around your story.</p>
+        </div>
+        <div class="wedding-layout">
+          <div class="wedding-feature"><img src="img/b170.jpg" alt="Bride and groom sharing a quiet moment in a cream suit and white gown" loading="lazy" decoding="async"><span class="wedding-tag">Together, always</span></div>
+          <div class="wedding-side">
+            <div class="wedding-small"><img src="img/b37.jpg" alt="Newlyweds walking hand in hand back down the church aisle as guests cheer" loading="lazy" decoding="async"></div>
+            <div class="wedding-small"><img src="img/b23.jpg" alt="Wedding rings resting in the couple’s joined palms during the ceremony" loading="lazy" decoding="async"></div>
+            <div class="wedding-small"><img src="img/w5.jpg" alt="Bridal details: white roses, crystal heels and jewellery arranged on soft fabric" loading="lazy" decoding="async"></div>
+            <div class="wedding-small"><img src="img/w7.jpg" alt="Groom in a tuxedo and bow tie laughing as he gets ready by a window" loading="lazy" decoding="async"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="service-section" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-kicker">Ways we can work together</div><h2 id="services-title">Made for people<br>and their stories.</h2></div>
+          <p>Every commission starts with a conversation about what the images need to do—and how you want them to feel.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none"><rect x="4" y="7" width="20" height="15" rx="3" stroke="currentColor" stroke-width="1.7"/><circle cx="14" cy="14.5" r="4.2" stroke="currentColor" stroke-width="1.7"/><path d="M9 7 10.5 4.8h7L19 7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+            <h3>Portraits, your way</h3><p>Portraits for individuals, couples, families, milestones, and the version of yourself you want to remember.</p>
+            <ul><li>Personal portraiture</li><li>Milestones</li><li>Family sessions</li></ul>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none"><path d="M5 22c8.4 0 15-6.6 15-15-8.4 0-15 6.6-15 15Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M5 22c3-5.4 7.2-9.1 13-12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M18 7c1.5-2 3.3-2.7 5.1-2.3.4 2.2-.6 4.3-2.7 5.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <h3>Brands &amp; editorial</h3><p>Clear, thoughtful imagery for teams who care about how their story looks and what it says.</p>
+            <ul><li>Campaigns</li><li>Lookbooks</li><li>Creative projects</li></ul>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none"><path d="M14 23s-8-4.6-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 22 12c0 6.4-8 11-8 11Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m10.5 14 2.2 2.2 4.8-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Wedding stories</h3><p>Careful coverage from the details and the nerves to the walk back down the aisle and everything after.</p>
+            <ul><li>Couples</li><li>Ceremony</li><li>Day coverage</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="wrap about-layout">
+        <div class="about-photo-wrap"><div class="about-photo"><img src="img/david.jpg" alt="Black-and-white portrait of photographer David Ogheneovo standing with arms crossed" loading="lazy" decoding="async"></div></div>
+        <div class="about-copy">
+          <div class="section-kicker">A little about the photographer</div>
+          <h2 id="about-title">Behind the<br><em>lens.</em></h2>
+          <p>David Ogheneovo is a professional portrait photographer based in Lagos, Nigeria, with over four years of experience in the photography industry.</p>
+          <p>His work is rooted in capturing people, expressing individuality, and telling stories through images. With an eye for composition, lighting, and creative presentation, he approaches each project with the intention of creating photographs that feel visually compelling and meaningful.</p>
+          <p>Through independent projects, creative collaborations, and professional studio environments, David continues to grow his practice and bring ideas to life through photography.</p>
+          <blockquote class="about-quote">“Photography is about creating images that communicate, connect, and leave a lasting impression.”</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact-panel">
+          <div class="contact-copy">
+            <div class="section-kicker">Have a story in mind?</div>
+            <h2 id="contact-title">Let’s make something <span style="color:var(--leaf)">lasting.</span></h2>
+            <p>For commissions, collaborations, and studio bookings, send a few lines about the project. I’d love to hear what you’re imagining.</p>
+            <div class="contact-location"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 18s6-5.1 6-10a6 6 0 1 0-12 0c0 4.9 6 10 6 10Z" stroke="currentColor" stroke-width="1.6"/><circle cx="10" cy="8" r="2" stroke="currentColor" stroke-width="1.6"/></svg> Lagos, Nigeria · Available for commissions</div>
+          </div>
+          <div class="contact-card">
+            <h3>Start a conversation</h3>
+            <p>Choose the way that works best for you.</p>
+            <div class="contact-links">
+              <a class="contact-link" href="mailto:davidedeyan@gmail.com"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2.5" y="4" width="15" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="m3.5 5.5 6.5 5 6.5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Email</small>davidedeyan@gmail.com</span></a>
+              <a class="contact-link" href="https://wa.me/2347015868220" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16.7 9.7a6.7 6.7 0 0 1-9.9 5.9l-3.5.9.9-3.4a6.7 6.7 0 1 1 12.5-3.4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M7.2 7.1c.2-.4.4-.4.7-.4h.3c.1 0 .3 0 .4.3l.6 1.4c.1.2.1.3 0 .5l-.4.5c-.1.1-.2.3-.1.5.3.6.8 1.1 1.4 1.5.2.1.4.2.5 0l.6-.6c.2-.2.3-.2.5-.1l1.3.6c.2.1.3.2.3.4 0 .3-.2.9-.6 1.2-.4.4-.9.5-1.5.3-1-.3-2-.9-2.8-1.7-.8-.8-1.4-1.7-1.6-2.5-.2-.8 0-1.4.4-1.9Z" fill="currentColor"/></svg><span><small>WhatsApp</small>+234 701 586 8220</span></a>
+              <a class="contact-link" href="https://instagram.com/iamdavidvisuals_" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="4" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="10" r="3.2" stroke="currentColor" stroke-width="1.5"/><circle cx="14.6" cy="5.7" r=".9" fill="currentColor"/></svg><span><small>Instagram</small>@iamdavidvisuals_</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <a class="footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M5.5 11.5a3 3 0 0 1 3-3h15a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3h-15a3 3 0 0 1-3-3v-10Z" stroke="currentColor" stroke-width="1.8"/><circle cx="16" cy="16.5" r="4.3" stroke="currentColor" stroke-width="1.8"/><path d="M11 8.5 12.4 6h6.2L20 8.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>David Ogheneovo</a>
+      <span class="footer-note">© 2026 David Ogheneovo · Photography in Lagos, Nigeria</span>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+    const closeMenu = () => {
+      navLinks.classList.remove('is-open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Open menu');
+    };
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('is-open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+    });
+    navLinks.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') closeMenu();
+    });
+  </script>
+</body>
+</html>
